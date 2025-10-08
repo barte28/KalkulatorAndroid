@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string-array name="Spinner_Kalkulator">
+        <item>NWD</item>
+        <item>NWW</item>
+        <item>Potęgowanie</item>
+    </string-array>
+</resources>
